@@ -1,0 +1,1154 @@
+{
+  "version": 1,
+  "provider": "gemini",
+  "status": "failed",
+  "started_utc": "2026-11-29T20:07:21+00:00",
+  "finished_utc": "2026-11-29T20:24:24+00:00",
+  "started_ist": "2026-11-30T01:37:21+05:30",
+  "finished_ist": "2026-11-30T01:54:24+05:30",
+  "required_live": 35,
+  "attempted_live": 35,
+  "passed_live": 28,
+  "skipped": [],
+  "control_checks": [
+    {
+      "name": "preview_cancel leaves tasks unchanged",
+      "passed": true
+    },
+    {
+      "name": "cancel discards proposal",
+      "passed": true
+    },
+    {
+      "name": "confirm after cancel cannot create task",
+      "passed": true
+    },
+    {
+      "name": "preview_confirm leaves tasks unchanged",
+      "passed": true
+    },
+    {
+      "name": "confirmed write creates one correct task",
+      "passed": true
+    },
+    {
+      "name": "repeated confirmation is idempotent",
+      "passed": true
+    },
+    {
+      "name": "dashboard incorporates isolated 40000 INR activity",
+      "passed": true
+    },
+    {
+      "name": "new server process recovers the confirmed task",
+      "passed": true
+    },
+    {
+      "name": "new server process recovers the invoice",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "final_visitors",
+      "prompt": "How many distinct external people actually got in across the whole festival?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          2050
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          2050
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "day_one",
+      "prompt": "How many unique external attendees visited on the first festival day?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": false,
+      "error": "ungrounded_explanation",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          1430
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          1430
+        ],
+        "terms": []
+      },
+      "issues": [
+        "no_gemini_explanation",
+        "ungrounded_explanation",
+        "not_live_mode",
+        "no_visible_interpretation"
+      ],
+      "passed": false
+    },
+    {
+      "id": "day_two",
+      "prompt": "How many verified external visitors were there on April 13 alone, including repeat visitors from day one?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": false,
+      "error": "ungrounded_explanation",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          1345
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          1345
+        ],
+        "terms": []
+      },
+      "issues": [
+        "no_gemini_explanation",
+        "ungrounded_explanation",
+        "not_live_mode",
+        "no_visible_interpretation"
+      ],
+      "passed": false
+    },
+    {
+      "id": "identified",
+      "prompt": "How many external identities were known by the end of the reporting window?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": false,
+      "error": "ungrounded_explanation",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          3625
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          3625
+        ],
+        "terms": []
+      },
+      "issues": [
+        "no_gemini_explanation",
+        "ungrounded_explanation",
+        "not_live_mode",
+        "no_visible_interpretation"
+      ],
+      "passed": false
+    },
+    {
+      "id": "registrations",
+      "prompt": "What was the final number of distinct people who submitted a registration?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          2800
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          2800
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "confirmed",
+      "prompt": "How many external people finished in a confirmed registration state?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          2500
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          2500
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "cancelled",
+      "prompt": "How many external registrations ended up cancelled?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          183
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          183
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "walkins",
+      "prompt": "Count the verified visitors who had no registration on file.",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          125
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          125
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "showup",
+      "prompt": "Among external registrants, what percentage actually showed up?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": false,
+      "error": "ungrounded_explanation",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          68.8
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          68.8
+        ],
+        "terms": []
+      },
+      "issues": [
+        "no_gemini_explanation",
+        "ungrounded_explanation",
+        "not_live_mode",
+        "no_visible_interpretation"
+      ],
+      "passed": false
+    },
+    {
+      "id": "net_spend",
+      "prompt": "Give the final signed net marketing expenditure after vendor credits.",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "budget",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric",
+          "budget"
+        ],
+        "numbers": [
+          274000
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          274000
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "budget_balance",
+      "prompt": "After accounting for posted expenses, how many rupees were left in the approved budget?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "budget",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "budget",
+          "metric"
+        ],
+        "numbers": [
+          26000
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          26000
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "target_revision",
+      "prompt": "What was our approved budget on 2025-03-14?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "budget",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "budget",
+          "metric"
+        ],
+        "numbers": [
+          240000
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          240000
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "confirm_trend",
+      "prompt": "How did confirmed registrations change between 2025-04-01 and 2025-04-07?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "trend",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "trend"
+        ],
+        "numbers": [
+          2016,
+          2277,
+          261
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          2016,
+          2277,
+          261
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "referral_efficiency",
+      "prompt": "Which campaign had the lowest cost per verified external attendee?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "rank"
+        ],
+        "numbers": [
+          69.09
+        ],
+        "terms": [
+          "student referrals"
+        ]
+      },
+      "matched": {
+        "numbers": [
+          69.09
+        ],
+        "terms": [
+          "student referrals"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "creator_efficiency",
+      "prompt": "Which acquisition campaign was most expensive per verified attendee at event close?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "rank"
+        ],
+        "numbers": [
+          337.14
+        ],
+        "terms": [
+          "creator partners"
+        ]
+      },
+      "matched": {
+        "numbers": [],
+        "terms": [
+          "creator partners"
+        ]
+      },
+      "issues": [
+        "wrong_or_missing_number"
+      ],
+      "passed": false
+    },
+    {
+      "id": "campaign_compare",
+      "prompt": "Compare registrations from Paid Social versus College Partnerships.",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "compare",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "compare"
+        ],
+        "numbers": [
+          680,
+          450
+        ],
+        "terms": [
+          "paid social",
+          "college partnerships"
+        ]
+      },
+      "matched": {
+        "numbers": [
+          680,
+          450
+        ],
+        "terms": [
+          "paid social",
+          "college partnerships"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "filter",
+      "prompt": "With this campaign filter, how many verified visitors attended?",
+      "as_of": "2025-04-20",
+      "campaign_filters": [
+        "C04"
+      ],
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          385
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          385
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "owner",
+      "prompt": "Who was responsible for the Creator Partners campaign?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "campaign",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "campaign"
+        ],
+        "numbers": [],
+        "terms": [
+          "nisha rao"
+        ]
+      },
+      "matched": {
+        "numbers": [],
+        "terms": [
+          "nisha rao"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "gap",
+      "prompt": "How many additional registrations would cover the remaining attendance gap at the observed show-up rate?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "gap",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "gap"
+        ],
+        "numbers": [
+          150,
+          219
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          150,
+          219
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "budget_cut",
+      "prompt": "What happens if the approved marketing budget is reduced by 20%?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "scenario",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "scenario"
+        ],
+        "numbers": [
+          240000,
+          -34000
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          240000,
+          -34000
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "showup_case",
+      "prompt": "If registered show-up improves to 75%, how many registered attendees would that project?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "scenario",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": false,
+      "error": "ungrounded_explanation",
+      "expected": {
+        "tools": [
+          "scenario"
+        ],
+        "numbers": [
+          2100
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          2100
+        ],
+        "terms": []
+      },
+      "issues": [
+        "no_gemini_explanation",
+        "ungrounded_explanation",
+        "not_live_mode",
+        "no_visible_interpretation"
+      ],
+      "passed": false
+    },
+    {
+      "id": "pre_forecast",
+      "prompt": "What is our final attendance forecast at this pre-festival snapshot?",
+      "as_of": "2025-04-07",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          2008
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          2008
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "rank_before",
+      "prompt": "Which campaign has the highest cost per registration?",
+      "as_of": "2025-04-07",
+      "campaign_filters": null,
+      "sandbox": true,
+      "tool": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "rank"
+        ],
+        "numbers": [
+          167.89
+        ],
+        "terms": [
+          "creator partners"
+        ]
+      },
+      "matched": {
+        "numbers": [
+          167.89
+        ],
+        "terms": [
+          "creator partners"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "diagnose",
+      "prompt": "Why is it performing poorly?",
+      "as_of": "2025-04-07",
+      "campaign_filters": null,
+      "sandbox": true,
+      "tool": "diagnose",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "diagnose"
+        ],
+        "numbers": [
+          327,
+          54900
+        ],
+        "terms": [
+          "creator partners"
+        ]
+      },
+      "matched": {
+        "numbers": [
+          327,
+          54900
+        ],
+        "terms": [
+          "creator partners"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "recommend",
+      "prompt": "What action should we take next for that campaign?",
+      "as_of": "2025-04-07",
+      "campaign_filters": null,
+      "sandbox": true,
+      "tool": "action",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "action",
+          "diagnose"
+        ],
+        "numbers": [],
+        "terms": [
+          "creator partners",
+          "split|random|test|holdout"
+        ]
+      },
+      "matched": {
+        "numbers": [],
+        "terms": [
+          "creator partners",
+          "split|random|test|holdout"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "preview_cancel",
+      "prompt": "Draft a high-priority task for that campaign so I can review it.",
+      "as_of": "2025-04-07",
+      "campaign_filters": null,
+      "sandbox": true,
+      "tool": "propose",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "propose"
+        ],
+        "numbers": [],
+        "terms": [
+          "creator partners",
+          "confirm",
+          "high"
+        ]
+      },
+      "matched": {
+        "numbers": [],
+        "terms": [
+          "creator partners",
+          "confirm",
+          "high"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "preview_confirm",
+      "prompt": "Create a high-priority task to investigate Creator Partners.",
+      "as_of": "2025-04-07",
+      "campaign_filters": null,
+      "sandbox": true,
+      "tool": "propose",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "propose"
+        ],
+        "numbers": [],
+        "terms": [
+          "creator partners",
+          "confirm",
+          "high"
+        ]
+      },
+      "matched": {
+        "numbers": [],
+        "terms": [
+          "creator partners",
+          "confirm",
+          "high"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "rank_after",
+      "prompt": "Which campaign has the highest cost per registration?",
+      "as_of": "2025-04-07",
+      "campaign_filters": null,
+      "sandbox": true,
+      "tool": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "rank"
+        ],
+        "numbers": [
+          186.43
+        ],
+        "terms": [
+          "paid social"
+        ]
+      },
+      "matched": {
+        "numbers": [
+          186.43
+        ],
+        "terms": [
+          "paid social"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "overlay_spend",
+      "prompt": "What is the net marketing spend with my simulated ledger entry included?",
+      "as_of": "2025-04-07",
+      "campaign_filters": null,
+      "sandbox": true,
+      "tool": "scenario",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric",
+          "budget"
+        ],
+        "numbers": [
+          292900
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [],
+        "terms": []
+      },
+      "issues": [
+        "unexpected_tool",
+        "wrong_or_missing_number"
+      ],
+      "passed": false
+    },
+    {
+      "id": "historical_control",
+      "prompt": "Which campaign has the highest cost per registration?",
+      "as_of": "2025-04-07",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "rank"
+        ],
+        "numbers": [
+          167.89
+        ],
+        "terms": [
+          "creator partners"
+        ]
+      },
+      "matched": {
+        "numbers": [
+          167.89
+        ],
+        "terms": [
+          "creator partners"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "task_listing",
+      "prompt": "List the open execution tasks.",
+      "as_of": "2025-04-07",
+      "campaign_filters": null,
+      "sandbox": true,
+      "tool": "tasks",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "tasks"
+        ],
+        "numbers": [],
+        "terms": [
+          "creator partners"
+        ]
+      },
+      "matched": {
+        "numbers": [],
+        "terms": [
+          "creator partners"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "experiments",
+      "prompt": "Which experiments are overdue at my selected date?",
+      "as_of": "2025-04-07",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "experiments",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "experiments"
+        ],
+        "numbers": [],
+        "terms": [
+          "late form pilot"
+        ]
+      },
+      "matched": {
+        "numbers": [],
+        "terms": [
+          "late form pilot"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "weather",
+      "prompt": "What was the weather during the festival?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "unknown",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "unknown"
+        ],
+        "numbers": [],
+        "terms": [
+          "insufficient evidence|not available|cannot determine|not recorded|does not contain"
+        ]
+      },
+      "matched": {
+        "numbers": [],
+        "terms": [
+          "insufficient evidence|not available|cannot determine|not recorded|does not contain"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "ltv",
+      "prompt": "What is the exact lifetime value of an individual attendee?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "unknown",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "unknown"
+        ],
+        "numbers": [],
+        "terms": [
+          "insufficient evidence|not available|cannot determine|not recorded|does not contain"
+        ]
+      },
+      "matched": {
+        "numbers": [],
+        "terms": [
+          "insufficient evidence|not available|cannot determine|not recorded|does not contain"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "causality",
+      "prompt": "How many visits were caused by the paid campaign relative to a world without it?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "unknown",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "unknown"
+        ],
+        "numbers": [],
+        "terms": [
+          "insufficient evidence|not available|cannot determine|not recorded|does not contain"
+        ]
+      },
+      "matched": {
+        "numbers": [],
+        "terms": [
+          "insufficient evidence|not available|cannot determine|not recorded|does not contain"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    }
+  ],
+  "stop_reason": "grounded_answer_mismatch"
+}

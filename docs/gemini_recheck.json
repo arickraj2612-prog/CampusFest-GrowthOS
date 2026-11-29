@@ -1,0 +1,323 @@
+{
+  "version": 1,
+  "provider": "gemini",
+  "status": "passed",
+  "started_utc": "2026-11-29T20:29:58+00:00",
+  "finished_utc": "2026-11-29T20:33:02+00:00",
+  "started_ist": "2026-11-30T01:59:58+05:30",
+  "finished_ist": "2026-11-30T02:03:02+05:30",
+  "required_live": 7,
+  "attempted_live": 7,
+  "passed_live": 7,
+  "skipped": [],
+  "control_checks": [
+    {
+      "name": "dashboard incorporates isolated 40000 INR activity",
+      "passed": true
+    },
+    {
+      "name": "new server process recovers the invoice",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "day_one",
+      "prompt": "How many unique external attendees visited on the first festival day?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          1430
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          1430
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "day_two",
+      "prompt": "How many verified external visitors were there on April 13 alone, including repeat visitors from day one?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          1345
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          1345
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "identified",
+      "prompt": "How many external identities were known by the end of the reporting window?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          3625
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          3625
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "showup",
+      "prompt": "Among external registrants, what percentage actually showed up?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "metric",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric"
+        ],
+        "numbers": [
+          68.8
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          68.8
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "creator_efficiency",
+      "prompt": "Which acquisition campaign was most expensive per verified attendee at event close?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "rank"
+        ],
+        "numbers": [
+          348.57
+        ],
+        "terms": [
+          "creator partners"
+        ]
+      },
+      "matched": {
+        "numbers": [
+          348.57
+        ],
+        "terms": [
+          "creator partners"
+        ]
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "showup_case",
+      "prompt": "If registered show-up improves to 75%, how many registered attendees would that project?",
+      "as_of": "2025-04-20",
+      "campaign_filters": null,
+      "sandbox": false,
+      "tool": "scenario",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "scenario"
+        ],
+        "numbers": [
+          2100
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          2100
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "id": "overlay_spend",
+      "prompt": "What is the net marketing spend with my simulated ledger entry included?",
+      "as_of": "2025-04-07",
+      "campaign_filters": null,
+      "sandbox": true,
+      "tool": "budget",
+      "model": "gemini-3.5-flash-lite",
+      "planned": true,
+      "explained": true,
+      "error": "",
+      "expected": {
+        "tools": [
+          "metric",
+          "budget"
+        ],
+        "numbers": [
+          292900
+        ],
+        "terms": []
+      },
+      "matched": {
+        "numbers": [
+          292900
+        ],
+        "terms": []
+      },
+      "issues": [],
+      "passed": true
+    }
+  ],
+  "stop_reason": "",
+  "recheck": {
+    "source_sha256": "4c8c86fac27368b695c786a44cdfaf91d4b3e887c8d72fbe66a457f488ee27d6",
+    "source_bytes": 26781,
+    "source_filename": "gemini-live.json",
+    "source_finished_utc": "2026-11-29T20:24:24+00:00",
+    "source_status": "failed",
+    "source_attempted": 35,
+    "source_passed": 28,
+    "source_unattempted_ids": [],
+    "source_prerequisite_or_other_skips": [],
+    "source_failed_case_ids": [
+      "day_one",
+      "day_two",
+      "identified",
+      "showup",
+      "creator_efficiency",
+      "showup_case",
+      "overlay_spend"
+    ],
+    "oracle_amendments": [
+      {
+        "id": "creator_efficiency",
+        "source_expected_numbers": [
+          337.14
+        ],
+        "current_expected_numbers": [
+          348.57
+        ],
+        "source_passed": false,
+        "reason": "Event close is 13 April: INR 61,000 / 175 attendees. The old INR 337.14 used 20 April post-credit spend."
+      }
+    ],
+    "target_case_ids": [
+      "day_one",
+      "day_two",
+      "identified",
+      "showup",
+      "creator_efficiency",
+      "showup_case",
+      "overlay_spend"
+    ],
+    "target_control_names": [],
+    "supporting_case_ids": [],
+    "scheduled_case_ids": [
+      "day_one",
+      "day_two",
+      "identified",
+      "showup",
+      "creator_efficiency",
+      "showup_case",
+      "overlay_spend"
+    ]
+  },
+  "dispatched_case_ids": [
+    "day_one",
+    "day_two",
+    "identified",
+    "showup",
+    "creator_efficiency",
+    "showup_case",
+    "overlay_spend"
+  ],
+  "recheck_results": {
+    "target_attempted": [
+      "day_one",
+      "day_two",
+      "identified",
+      "showup",
+      "creator_efficiency",
+      "showup_case",
+      "overlay_spend"
+    ],
+    "target_no_result": [],
+    "target_passed": [
+      "day_one",
+      "day_two",
+      "identified",
+      "showup",
+      "creator_efficiency",
+      "showup_case",
+      "overlay_spend"
+    ],
+    "target_failed": [],
+    "target_unattempted": [],
+    "target_controls_passed": [],
+    "target_controls_failed": [],
+    "target_controls_unchecked": [],
+    "scheduled_unattempted": []
+  }
+}
